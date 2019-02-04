@@ -20,4 +20,4 @@ OR
 
 use the git clone command to clone it to a particular folder (for now, let's place it in DEMO folder), such as-
 
-git clone https://github.com/gitsumanmandal/json-yaml-generator DEMO_folder_path
+`git clone https://github.com/gitsumanmandal/json-yaml-generator DEMO_folder_path`
